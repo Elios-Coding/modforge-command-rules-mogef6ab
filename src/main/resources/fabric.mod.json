@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "command-rules-mogef6ab",
+  "version": "${version}",
+  "name": "DropMultiplier",
+  "description": "Adds /multiplier and /mobmulti commands that toggle or set a global drop multiplier for players (stored in gamerules-like state) and applies it to simple test actions.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/command-rules-mogef6ab/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.commandrules.CommandRulesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
